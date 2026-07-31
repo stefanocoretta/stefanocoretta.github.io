@@ -48,11 +48,11 @@ I engage in spiritual practices and pagan magick with a strong elemental basis, 
 ::: g-col-6
 #### Interests
 
-- [Phonetology](/posts/2021-05-29-views-on-language/index.qmd#phonetology) (i.e. Speech, Phonetics, Phonology)
 - Research Methods and Statistics
-- Language description
-- Typology and Diachronic linguistics
-- Graphemics
+- Applied Bayesian inference
+- Open Research
+- Regression modelling
+- Philosophy of statistics
 :::
 
 ::: g-col-6
